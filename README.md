@@ -1,8 +1,9 @@
 # CdaPrism HL7 C-CDA Viewer — Offline HL7 CDA R2 / C-CDA R2.1, USCDI & FHIR R4 Workbench for JetBrains IDEs
 
+[![JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/37167-cdaprism-hl7-c-cda-viewer?label=JetBrains_Marketplace_%2337167&color=0D9488)](https://plugins.jetbrains.com/plugin/37167-cdaprism-hl7-c-cda-viewer)
 [![Portal](https://img.shields.io/badge/Docs_%26_Reference-ediprism.github.io%2Fcda%2F-0D9488)](https://ediprism.github.io/cda/)
 [![Execution](https://img.shields.io/badge/Execution-100%25_Offline_%26_Air--Gapped-10B981)](https://ediprism.github.io/privacy.html)
-[![Platform](https://img.shields.io/badge/JetBrains_IDEs-2025.1%2B_(IDEA_%2F_Rider_%2F_PyCharm_%2F_DataGrip)-087CFA)](https://plugins.jetbrains.com/vendor/21745)
+[![Platform](https://img.shields.io/badge/JetBrains_IDEs-2025.1%2B_(IDEA_%2F_Rider_%2F_PyCharm_%2F_DataGrip)-087CFA)](https://plugins.jetbrains.com/plugin/37167-cdaprism-hl7-c-cda-viewer)
 
 **Deterministic, 100% offline / air-gapped clinical document inspector for `HL7 CDA R2`, `C-CDA R2.1` (`CCD`, `Discharge Summary`, `Progress Note`, `Referral Note`), and `USCDI` XML files (`.xml`, `.cda`, `.ccda`) featuring zero-hijack `<ClinicalDocument>` detection, structured clinical section & coded entry exploration (`LOINC`, `SNOMED CT`, `RxNorm`, `ICD-10-CM`, `CVX`, `CPT`), offline C-CDA structural validation, semantic `Ctrl+D` clinical diff, 1-click offline `C-CDA -> FHIR R4 Bundle JSON` conversion, and deterministic `HmacSHA256` HIPAA Safe Harbor PHI scrubbing across all JetBrains IDEs.**
 
