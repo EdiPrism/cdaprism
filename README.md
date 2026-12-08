@@ -9,6 +9,8 @@
 - **100% Local & Air-Gapped:** Zero backend servers, zero telemetry, zero cloud or LLM API calls, zero patient PHI egress.
 - **Zero-Hijack `.xml` Detection:** Inspects only the first `4 KB` of `.xml` files for `<ClinicalDocument` + `urn:hl7-org:v3`, leaving `pom.xml`, Android manifests, and regular XML completely untouched.
 
+![CdaPrism HL7 C-CDA Viewer Chart Summary, Coded Entries, C-CDA R2.1 Validator, Semantic Diff, FHIR R4 Bundle Export & HIPAA Safe Harbor Scrubber](./assets/cdaprism-showcase.gif)
+
 ---
 
 ## Free Tier vs. `[Pro]` Feature Matrix
